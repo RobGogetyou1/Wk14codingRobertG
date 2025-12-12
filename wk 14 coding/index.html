@@ -1,0 +1,61 @@
+<!-- membership.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Membership Registration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <h1 class="title">Membership Registration</h1>
+
+      <form class="form" action="#" method="post" novalidate>
+        <div class="field">
+          <label for="firstName">First Name:</label>
+          <input id="firstName" name="firstName" type="text" placeholder="" required />
+        </div>
+
+        <div class="field">
+          <label for="lastName">Last Name:</label>
+          <input id="lastName" name="lastName" type="text" placeholder="" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email:</label>
+          <input id="email" name="email" type="email" placeholder="" required />
+        </div>
+
+        <div class="field">
+          <label for="password">Password:</label>
+          <input id="password" name="password" type="password" placeholder="" required />
+        </div>
+
+        <fieldset class="field radios">
+          <legend>Membership Type:</legend>
+
+          <label class="radio">
+            <input type="radio" name="plan" value="basic" required />
+            <span>Basic</span>
+          </label>
+
+          <label class="radio">
+            <input type="radio" name="plan" value="premium" />
+            <span>Premium</span>
+          </label>
+
+          <label class="radio">
+            <input type="radio" name="plan" value="vip" />
+            <span>VIP</span>
+          </label>
+        </fieldset>
+
+        <button class="btn" type="submit">Register</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
+q

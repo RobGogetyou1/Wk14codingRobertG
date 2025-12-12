@@ -1,0 +1,118 @@
+/* styles.css */
+:root{
+  --bg: #f3f4f6;          /* page background (light grey) */
+  --card: #ffffff;        /* card background */
+  --border: #e5e7eb;      /* subtle borders */
+  --text: #111827;        /* dark text */
+  --muted: #6b7280;       /* label color */
+  --accent: #22c55e;      /* green button */
+  --accent-dark: #16a34a; /* green hover */
+  --radius: 14px;
+  --shadow: 0 2px 10px rgba(0,0,0,.06);
+  --input-radius: 8px;
+}
+
+*{ box-sizing: border-box; }
+
+html,body{
+  height:100%;
+  margin:0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji", "Segoe UI Symbol";
+  color: var(--text);
+  background: var(--bg);
+}
+
+.page{
+  min-height:100%;
+  display:grid;
+  place-items:center;
+  padding: 32px 16px;
+}
+
+.card{
+  width: 100%;
+  max-width: 560px;        /* roomy like the screenshot */
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  padding: 28px 28px 22px;
+}
+
+.title{
+  margin: 0 0 22px;
+  font-size: 32px;         /* big heading, similar weight */
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.form{ width: 100%; }
+
+.field{
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+label, legend{
+  font-size: 16px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"]{
+  width: 100%;
+  height: 44px;
+  padding: 10px 12px;
+  border-radius: var(--input-radius);
+  border: 1px solid var(--border);
+  background: #fff;
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+input:focus{
+  border-color: #9ca3af;
+  box-shadow: 0 0 0 3px rgba(34,197,94,.15);
+}
+
+.radios{
+  border: 0;
+  padding: 0;
+  margin: 6px 0 18px;
+}
+
+.radio{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 6px 0;
+  color: var(--text);
+}
+
+.radio input{
+  width: 18px;
+  height: 18px;
+}
+
+.btn{
+  width: 100%;
+  height: 46px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .15s ease, transform .02s ease-in-out;
+}
+
+.btn:hover{ background: var(--accent-dark); }
+.btn:active{ transform: translateY(1px); }
+
+@media (max-width: 420px){
+  .title{ font-size: 26px; }
+}
